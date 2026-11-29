@@ -1,0 +1,86 @@
+#!/usr/bin/env bash
+set -eu
+
+repo=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+bridge=/sys/module/evo16_readonly
+node=/dev/evo16-readonly
+expected_version=2-route34
+
+bridge_version() {
+    if [[ -r "$bridge/version" ]]; then
+        cat "$bridge/version"
+    fi
+}
+
+cleanup() {
+    local status=$?
+
+    if (( status != 0 && previous_removed )); then
+        printf '%s\n' 'Restaurando o módulo evo16_readonly anterior.' >&2
+        if (( replacement_loaded )) && ! sudo rmmod evo16_readonly; then
+            printf '%s\n' 'Rollback falhou: não foi possível remover o módulo novo.' >&2
+        elif ! sudo insmod "$backup"; then
+            printf '%s\n' 'Rollback falhou: não foi possível carregar o módulo anterior.' >&2
+        else
+            printf '%s\n' 'Módulo anterior restaurado.' >&2
+        fi
+    fi
+    rm -rf -- "$build"
+    return "$status"
+}
+
+if [[ $(bridge_version) != "$expected_version" ]]; then
+    if [[ -d "$bridge" ]]; then
+        if [[ ! -c "$node" ]]; then
+            printf '%s\n' "Módulo presente, mas $node está indisponível. Use o terminal do Ubuntu Studio." >&2
+            exit 1
+        fi
+        action='substituir o módulo evo16_readonly carregado'
+    else
+        action='carregar o módulo evo16_readonly'
+    fi
+
+    printf 'Digite CARREGAR para autorizar compilar e %s: ' "$action" >&2
+    if ! IFS= read -r answer </dev/tty || [[ "$answer" != CARREGAR ]]; then
+        printf '%s\n' 'Carregamento cancelado.' >&2
+        exit 1
+    fi
+
+    build=$(mktemp -d)
+    previous_removed=0
+    replacement_loaded=0
+    backup="$build/evo16_readonly-anterior.ko"
+    trap cleanup EXIT
+    mkdir -- "$build/kernel" "$build/include"
+    cp -- "$repo/kernel/"{Makefile,evo16_readonly.c} "$build/kernel/"
+    cp -- "$repo/include/evo16_bridge_uapi.h" "$build/include/"
+    make -C "$build/kernel" >&2
+    if [[ $(bridge_version) != "$expected_version" ]]; then
+        sudo -v
+        if [[ -d "$bridge" ]]; then
+            backup_source="$repo/kernel/build-7.0.0-43-generic/kernel/evo16_readonly.ko"
+            if [[ $(uname -r) != 7.0.0-43-generic ]] ||
+               ! cp -- "$backup_source" "$backup" ||
+               ! loaded_srcversion=$(cat "$bridge/srcversion") ||
+               [[ -z "$loaded_srcversion" ||
+                  $(modinfo -F name "$backup") != evo16_readonly ||
+                  $(modinfo -F vermagic "$backup") != '7.0.0-43-generic '* ||
+                  $(modinfo -F srcversion "$backup") != "$loaded_srcversion" ||
+                  $(modinfo -F version "$backup") != "$(bridge_version)" ]]; then
+                printf '%s\n' 'Substituição cancelada: módulo anterior compatível indisponível para recuperação.' >&2
+                exit 1
+            fi
+            sudo rmmod evo16_readonly
+            previous_removed=1
+        fi
+        sudo insmod "$build/kernel/evo16_readonly.ko"
+        replacement_loaded=1
+    fi
+fi
+
+if [[ $(bridge_version) != "$expected_version" || ! -c "$node" ]]; then
+    printf '%s\n' "Versão atualizada da bridge ou $node indisponível. Consulta interrompida." >&2
+    exit 1
+fi
+
+sudo env PYTHONPATH="$repo/src" python3 -B -m evolinux.read_output_pair_route

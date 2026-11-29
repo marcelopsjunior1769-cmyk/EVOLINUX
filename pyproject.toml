@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evolinux"
+version = "0.5.1"
+description = "GUI Tkinter com simulação e diagnóstico ALSA/PipeWire somente de leitura da EVO 16"
+requires-python = ">=3.10"
+
+[project.scripts]
+evolinux = "evolinux.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+evolinux = ["data/phase2/*.json"]

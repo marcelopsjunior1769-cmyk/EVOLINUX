@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "control": "main_volume",
+  "request": {
+    "control": "main_volume",
+    "input": null,
+    "request_type": 161,
+    "request": 1,
+    "value": 4608,
+    "index": 13824,
+    "length": 2,
+    "timeout_ms": 1000,
+    "usb_id": "2708:000a",
+    "source_commit": "f01fcf3fb5db8bab090fcf7a75333c70ba023102",
+    "executable": false,
+    "locally_verified": false,
+    "requires_specific_confirmation": true
+  },
+  "hardware_writes_enabled": false,
+  "playback_enabled": false,
+  "positions": [
+    {
+      "step": "A",
+      "panel_level": "30",
+      "readings": [
+        {
+          "received_hex": "cdcc",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -51.19921875,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        },
+        {
+          "received_hex": "cdcc",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -51.19921875,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        },
+        {
+          "received_hex": "cdcc",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -51.19921875,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "status": "estável"
+    },
+    {
+      "step": "B",
+      "panel_level": "20",
+      "readings": [
+        {
+          "received_hex": "00c0",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -64.0,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        },
+        {
+          "received_hex": "00c0",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -64.0,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        },
+        {
+          "received_hex": "00c0",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -64.0,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "status": "estável"
+    },
+    {
+      "step": "C",
+      "panel_level": "10",
+      "readings": [
+        {
+          "received_hex": "00a0",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -96.0,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        },
+        {
+          "received_hex": "00a0",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -96.0,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        },
+        {
+          "received_hex": "00a0",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -96.0,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "status": "estável"
+    },
+    {
+      "step": "A_retorno",
+      "panel_level": "30",
+      "readings": [
+        {
+          "received_hex": "cdcc",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -51.19921875,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        },
+        {
+          "received_hex": "cdcc",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -51.19921875,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        },
+        {
+          "received_hex": "cdcc",
+          "actual_length": 2,
+          "state": "decoded_candidate",
+          "control": "main_volume",
+          "input": null,
+          "historical": true,
+          "locally_verified": false,
+          "value": -51.19921875,
+          "possible_silence": false,
+          "observed_at": "2000-01-01T00:00:00+00:00"
+        }
+      ],
+      "status": "estável"
+    }
+  ],
+  "error": null,
+  "identity": {
+    "idVendor": "2708",
+    "idProduct": "000a",
+    "bcdDevice": "0130",
+    "bConfigurationValue": "1",
+    "descriptors_hex": "12010002ef02014008270a003001010200020902ea02040103c0fa080b00030100200009040000010101200509240100020850020108240a290307000608240a2c0007000708240a2d000700080a240b2803292c2d0309112402020101002818000000000c10000b7a24060a330000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c2403140103000a2810000011240201010200281800000000241000001024093a000001011800000000ff00001024093e0000010101000000000000006a24060b0100000000000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000c240316010100342810000a152409340000060b020c0d37361800000000000000152409330000060b010c0d37361c0000000000000011240932000002020122000000000000002824043c0132060000000000ffffffffffffffffffffffffffffffffffffffffffffffffffff00002224060c3c00000000000000000000000000000000000000000000000000000000001f24043d0132040000000000ffffffffffffffffffffffffffffffffff00001a24060d3d000000000000000000000000000000000000000000112409370200020c0d0500000000000000112409360100020c0d0600000000000000070582030600080904010000010220000904010101010220001024010200010100000018000000000c06240201031807050105a8030108250100000208000904020000010220000904020101010220001024011600010100000018000000002406240201031807058125a8030108250100000208000904030000fe010104092107fa00400010010902ea02040103c0fa080b00030100200009040000010101200509240100020850020108240a290307000608240a2c0007000708240a2d000700080a240b2803292c2d0309112402020101002818000000000c10000b7a24060a330000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c2403140103000a2810000011240201010200281800000000241000001024093a000001011800000000ff00001024093e0000010101000000000000006a24060b0100000000000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000030030000300300003003000c240316010100342810000a152409340000060b020c0d37361800000000000000152409330000060b010c0d37361c0000000000000011240932000002020122000000000000002824043c0132060000000000ffffffffffffffffffffffffffffffffffffffffffffffffffff00002224060c3c00000000000000000000000000000000000000000000000000000000001f24043d0132040000000000ffffffffffffffffffffffffffffffffff00001a24060d3d000000000000000000000000000000000000000000112409370200020c0d0500000000000000112409360100020c0d0600000000000000070582030600080904010000010220000904010101010220001024010200010100000018000000000c06240201031807050105a8030108250100000208000904020000010220000904020101010220001024011600010100000018000000002406240201031807058125a8030108250100000208000904030000fe010104092107fa0040001001"
+  },
+  "status": "correlacionado",
+  "interpretation": "Três códigos distintos acompanham a ordem do painel e o código inicial retorna. Quando presente no nível mais baixo, 0080 é um possível piso ou silêncio."
+}

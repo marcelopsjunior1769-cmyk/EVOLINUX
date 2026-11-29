@@ -1,0 +1,28 @@
+{
+  "provenance": "Transcrição dos resumos colados pela equipe do projeto no chat; não são os arquivos JSON integrais nem novas leituras USB.",
+  "date_local": "2026-11-09",
+  "read_semantics_scope": "Comparação manual somente das entradas analógicas 3 e 4; não valida escrita USB nem outras entradas.",
+  "observations": [
+    {
+      "filename": "leitura-phantom3-20261109-221529.json",
+      "manual_report": "Usuário confirmou ter ligado o Phantom nas duas entradas, 3 e 4.",
+      "phantom_hex": ["00000000", "00000000", "01000000", "01000000", "00000000", "00000000", "00000000", "00000000"],
+      "link_3_4_hex": ["00000000", "00000000"]
+    },
+    {
+      "filename": "leitura-phantom3-20261109-223213.json",
+      "manual_report": "Usuário confirmou que as duas entradas continuavam ligadas.",
+      "phantom_hex": ["00000000", "00000000", "01000000", "01000000", "00000000", "00000000", "00000000", "00000000"],
+      "link_3_4_hex": ["00000000", "00000000"]
+    },
+    {
+      "filename": "leitura-phantom3-20261109-223748.json",
+      "manual_report": "Usuário desligou a entrada 4 no painel, mantendo a 3 ligada durante a coleta.",
+      "phantom_hex": ["00000000", "00000000", "01000000", "00000000", "00000000", "00000000", "00000000", "00000000"],
+      "link_3_4_hex": ["00000000", "00000000"]
+    }
+  ],
+  "after_test": "Usuário informou ter desligado o Phantom restante; não foi fornecida coleta USB posterior a essa restauração.",
+  "software_writes_tested": false,
+  "physical_output_mapping_confirmed": false
+}
