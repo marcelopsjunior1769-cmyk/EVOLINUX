@@ -1,0 +1,246 @@
+{
+    "schema_version":  1,
+    "device":  {
+                   "pid":  "0x000A",
+                   "bcd_device":  "0x0130",
+                   "vid":  "0x2708"
+               },
+    "destinations":  [
+                         {
+                             "id":  "analog-1-2",
+                             "channels":  [
+                                              1,
+                                              2
+                                          ],
+                             "group":  "analog",
+                             "physical_signal_validated":  false,
+                             "routing_indices":  [
+                                                     0,
+                                                     1
+                                                 ]
+                         },
+                         {
+                             "id":  "analog-3-4",
+                             "channels":  [
+                                              3,
+                                              4
+                                          ],
+                             "group":  "analog",
+                             "physical_signal_validated":  false,
+                             "routing_indices":  [
+                                                     2,
+                                                     3
+                                                 ]
+                         },
+                         {
+                             "id":  "analog-5-6",
+                             "channels":  [
+                                              5,
+                                              6
+                                          ],
+                             "group":  "analog",
+                             "physical_signal_validated":  false,
+                             "routing_indices":  [
+                                                     4,
+                                                     5
+                                                 ]
+                         },
+                         {
+                             "id":  "analog-7-8",
+                             "channels":  [
+                                              7,
+                                              8
+                                          ],
+                             "group":  "analog",
+                             "physical_signal_validated":  false,
+                             "routing_indices":  [
+                                                     6,
+                                                     7
+                                                 ]
+                         },
+                         {
+                             "id":  "headphone-1",
+                             "stereo":  true,
+                             "group":  "headphone",
+                             "physical_signal_validated":  false,
+                             "routing_indices":  [
+                                                     104,
+                                                     105
+                                                 ],
+                             "ordinal_assignment":  "inferred_from_ui_row_order"
+                         },
+                         {
+                             "id":  "headphone-2",
+                             "stereo":  true,
+                             "group":  "headphone",
+                             "physical_signal_validated":  false,
+                             "routing_indices":  [
+                                                     106,
+                                                     107
+                                                 ],
+                             "ordinal_assignment":  "inferred_from_ui_row_order"
+                         },
+                         {
+                             "id":  "adat-1",
+                             "max_channels_at_44_1_or_48_khz":  8,
+                             "group":  "optical",
+                             "physical_signal_validated":  false,
+                             "routing_indices":  [
+                                                     396,
+                                                     397,
+                                                     398,
+                                                     399,
+                                                     400,
+                                                     401,
+                                                     402,
+                                                     403
+                                                 ],
+                             "routing_assignment":  "observed_in_official_ui_and_usb",
+                             "pairs":  [
+                                           {
+                                               "wValue":  [
+                                                              "0x060c",
+                                                              "0x060d"
+                                                          ],
+                                               "ui_label":  "9 + 10"
+                                           },
+                                           {
+                                               "wValue":  [
+                                                              "0x060e",
+                                                              "0x060f"
+                                                          ],
+                                               "ui_label":  "11 + 12"
+                                           },
+                                           {
+                                               "wValue":  [
+                                                              "0x0610",
+                                                              "0x0611"
+                                                          ],
+                                               "ui_label":  "13 + 14"
+                                           },
+                                           {
+                                               "wValue":  [
+                                                              "0x0612",
+                                                              "0x0613"
+                                                          ],
+                                               "ui_label":  "15 + 16"
+                                           }
+                                       ]
+                         },
+                         {
+                             "id":  "adat-2",
+                             "max_channels_at_44_1_or_48_khz":  8,
+                             "group":  "optical",
+                             "physical_signal_validated":  false,
+                             "routing_indices":  [
+                                                     404,
+                                                     405,
+                                                     406,
+                                                     407,
+                                                     408,
+                                                     409,
+                                                     410,
+                                                     411
+                                                 ],
+                             "routing_assignment":  "observed_in_official_ui_and_usb",
+                             "pairs":  [
+                                           {
+                                               "wValue":  [
+                                                              "0x0614",
+                                                              "0x0615"
+                                                          ],
+                                               "ui_label":  "17 + 18"
+                                           },
+                                           {
+                                               "wValue":  [
+                                                              "0x0616",
+                                                              "0x0617"
+                                                          ],
+                                               "ui_label":  "19 + 20"
+                                           },
+                                           {
+                                               "wValue":  [
+                                                              "0x0618",
+                                                              "0x0619"
+                                                          ],
+                                               "ui_label":  "21 + 22"
+                                           },
+                                           {
+                                               "wValue":  [
+                                                              "0x061a",
+                                                              "0x061b"
+                                                          ],
+                                               "ui_label":  "23 + 24"
+                                           }
+                                       ]
+                         }
+                     ],
+    "usb_streams":  {
+                        "capture":  {
+                                        "endpoint":  "0x81",
+                                        "channels":  24,
+                                        "interface":  2
+                                    },
+                        "playback":  {
+                                         "endpoint":  "0x01",
+                                         "channels":  24,
+                                         "interface":  1
+                                     }
+                    },
+    "linux":  {
+                  "alsa_channel_map":  null,
+                  "pipewire_channel_map":  null
+              },
+    "controls":  {
+                     "physical_main":  {
+                                           "status":  "external_firmware_1_30",
+                                           "wIndex":  "0x3600",
+                                           "wValue":  "0x1200",
+                                           "encoding":  "signed_le_q8_8"
+                                       },
+                     "headphone_volumes":  null,
+                     "monitor_switches":  [
+                                              {
+                                                  "name":  "Dim",
+                                                  "observed_payload":  "00",
+                                                  "activation_verified":  false,
+                                                  "frame":  12216,
+                                                  "wValue":  "0x0500",
+                                                  "wIndex":  "0x3600"
+                                              },
+                                              {
+                                                  "name":  "Cut",
+                                                  "observed_payload":  "00",
+                                                  "activation_verified":  false,
+                                                  "frame":  30140,
+                                                  "wValue":  "0x0400",
+                                                  "wIndex":  "0x3600"
+                                              }
+                                          ],
+                     "monitor_levels":  [
+                                            {
+                                                "frames":  [
+                                                               4469,
+                                                               7813,
+                                                               11325
+                                                           ],
+                                                "wIndex":  "0x3600",
+                                                "wValue":  "0x0600",
+                                                "name":  "Dim level",
+                                                "encoding":  "signed_le_q8_8"
+                                            },
+                                            {
+                                                "frames":  [
+                                                               15037,
+                                                               18481,
+                                                               21883
+                                                           ],
+                                                "wIndex":  "0x3600",
+                                                "wValue":  "0x1701",
+                                                "name":  "ALT trim",
+                                                "encoding":  "signed_le_q8_8"
+                                            }
+                                        ]
+                 },
+    "physical_signal_validation":  "not_performed"
+}

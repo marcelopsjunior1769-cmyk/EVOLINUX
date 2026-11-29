@@ -26,10 +26,16 @@ struct evo16_readonly_request {
 	__u16 interface_number;
 	__u32 timeout_ms;
 	__u32 actual_length;
+	__u16 bcd_device;
+	__u8 configuration;
+	__u8 reserved;
 	__u8 data[EVO16_READONLY_MAX_DATA];
 };
 
 #define EVO16_READONLY_IOCTL \
-	_IOWR(0xe6, 1, struct evo16_readonly_request)
+	_IOWR(0xe6, 2, struct evo16_readonly_request)
+
+#define EVO16_ROUTE_COMPARE_WRITE_IOCTL \
+	_IOW(0xe6, 3, struct evo16_readonly_request)
 
 #endif

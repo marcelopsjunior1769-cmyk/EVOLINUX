@@ -1,0 +1,964 @@
+{
+    "schema_version":  1,
+    "device":  {
+                   "pid":  "0x000A",
+                   "bcd_device":  "0x0130",
+                   "vid":  "0x2708"
+               },
+    "scope":  "observed official app USB writes",
+    "bmRequestType":  "0x21",
+    "bRequest":  "0x01",
+    "wIndex":  "0x3300",
+    "wLength":  1,
+    "physical_signal_validation":  "not_performed",
+    "evidence":  [
+                     "analysis/routing-all-transactions.json",
+                     "analysis/routing-analog-late-transactions.json",
+                     "analysis/routing-digital-transactions.json",
+                     "analysis/routing-complete-transactions.json",
+                     "analysis/routing-addresses-transactions.json",
+                     "analysis/routing-final-transactions.json",
+                     "analysis/routing-probe-transactions.json"
+                 ],
+    "routes":  [
+                   {
+                       "page":  "ANALOGUE OUTPUTS",
+                       "row":  0,
+                       "ui_label":  "1 + 2",
+                       "wValue":  [
+                                      "0x0600",
+                                      "0x0601"
+                                  ],
+                       "sources":  {
+                                       "MAIN MIX":  {
+                                                        "payload_hex":  [
+                                                                            "3f",
+                                                                            "40"
+                                                                        ],
+                                                        "frames":  [
+                                                                       2606,
+                                                                       2612
+                                                                   ],
+                                                        "utc":  "2026-11-18T03:58:22.1416138+00:00",
+                                                        "transcript":  "analysis/routing-all-transactions.json"
+                                                    },
+                                       "ALT SPK":  {
+                                                       "payload_hex":  [
+                                                                           "41",
+                                                                           "42"
+                                                                       ],
+                                                       "frames":  [
+                                                                      6502,
+                                                                      6504
+                                                                  ],
+                                                       "utc":  "2026-11-18T03:58:23.0315251+00:00",
+                                                       "transcript":  "analysis/routing-all-transactions.json"
+                                                   },
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    10568,
+                                                                    10570
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:23.9511110+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE B":  {
+                                                     "payload_hex":  [
+                                                                         "34",
+                                                                         "35"
+                                                                     ],
+                                                     "frames":  [
+                                                                    18602,
+                                                                    18604
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:25.7685359+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE C":  {
+                                                     "payload_hex":  [
+                                                                         "36",
+                                                                         "37"
+                                                                     ],
+                                                     "frames":  [
+                                                                    26288,
+                                                                    26294
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:27.5232077+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE D":  {
+                                                     "payload_hex":  [
+                                                                         "38",
+                                                                         "39"
+                                                                     ],
+                                                     "frames":  [
+                                                                    34106,
+                                                                    34112
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:29.2755489+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "00",
+                                                                            "01"
+                                                                        ],
+                                                        "frames":  [
+                                                                       83966,
+                                                                       83972
+                                                                   ],
+                                                        "utc":  null,
+                                                        "transcript":  "analysis/routing-analog-late-transactions.json"
+                                                    }
+                                   }
+                   },
+                   {
+                       "page":  "ANALOGUE OUTPUTS",
+                       "row":  1,
+                       "ui_label":  "3 + 4",
+                       "wValue":  [
+                                      "0x0602",
+                                      "0x0603"
+                                  ],
+                       "sources":  {
+                                       "MAIN MIX":  {
+                                                        "payload_hex":  [
+                                                                            "3f",
+                                                                            "40"
+                                                                        ],
+                                                        "frames":  [
+                                                                       55088,
+                                                                       55098
+                                                                   ],
+                                                        "utc":  "2026-11-18T03:58:34.0671509+00:00",
+                                                        "transcript":  "analysis/routing-all-transactions.json"
+                                                    },
+                                       "ALT SPK":  {
+                                                       "payload_hex":  [
+                                                                           "41",
+                                                                           "42"
+                                                                       ],
+                                                       "frames":  [
+                                                                      59212,
+                                                                      59218
+                                                                  ],
+                                                       "utc":  "2026-11-18T03:58:34.9885001+00:00",
+                                                       "transcript":  "analysis/routing-all-transactions.json"
+                                                   },
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    63190,
+                                                                    63192
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:35.9160152+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE B":  {
+                                                     "payload_hex":  [
+                                                                         "34",
+                                                                         "35"
+                                                                     ],
+                                                     "frames":  [
+                                                                    71544,
+                                                                    71550
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:37.7981399+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE C":  {
+                                                     "payload_hex":  [
+                                                                         "36",
+                                                                         "37"
+                                                                     ],
+                                                     "frames":  [
+                                                                    79698,
+                                                                    79704
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:39.6600568+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE D":  {
+                                                     "payload_hex":  [
+                                                                         "38",
+                                                                         "39"
+                                                                     ],
+                                                     "frames":  [
+                                                                    87772,
+                                                                    87778
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:41.5071066+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "02",
+                                                                            "03"
+                                                                        ],
+                                                        "frames":  [
+                                                                       127688,
+                                                                       127694
+                                                                   ],
+                                                        "utc":  null,
+                                                        "transcript":  "analysis/routing-analog-late-transactions.json"
+                                                    }
+                                   }
+                   },
+                   {
+                       "page":  "ANALOGUE OUTPUTS",
+                       "row":  2,
+                       "ui_label":  "5 + 6",
+                       "wValue":  [
+                                      "0x0604",
+                                      "0x0605"
+                                  ],
+                       "sources":  {
+                                       "MAIN MIX":  {
+                                                        "payload_hex":  [
+                                                                            "3f",
+                                                                            "40"
+                                                                        ],
+                                                        "frames":  [
+                                                                       108680,
+                                                                       108686
+                                                                   ],
+                                                        "utc":  "2026-11-18T03:58:46.2510485+00:00",
+                                                        "transcript":  "analysis/routing-all-transactions.json"
+                                                    },
+                                       "ALT SPK":  {
+                                                       "payload_hex":  [
+                                                                           "41",
+                                                                           "42"
+                                                                       ],
+                                                       "frames":  [
+                                                                      112788,
+                                                                      112790
+                                                                  ],
+                                                       "utc":  "2026-11-18T03:58:47.1887838+00:00",
+                                                       "transcript":  "analysis/routing-all-transactions.json"
+                                                   },
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    116744,
+                                                                    116746
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:48.0828275+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE B":  {
+                                                     "payload_hex":  [
+                                                                         "34",
+                                                                         "35"
+                                                                     ],
+                                                     "frames":  [
+                                                                    124816,
+                                                                    124818
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:49.9212959+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE C":  {
+                                                     "payload_hex":  [
+                                                                         "36",
+                                                                         "37"
+                                                                     ],
+                                                     "frames":  [
+                                                                    132524,
+                                                                    132530
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:51.6752111+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE D":  {
+                                                     "payload_hex":  [
+                                                                         "38",
+                                                                         "39"
+                                                                     ],
+                                                     "frames":  [
+                                                                    140268,
+                                                                    140274
+                                                                ],
+                                                     "utc":  "2026-11-18T03:58:53.4291211+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "04",
+                                                                            "05"
+                                                                        ],
+                                                        "frames":  [
+                                                                       155656,
+                                                                       155682
+                                                                   ],
+                                                        "utc":  "2026-11-18T03:58:55.1951366+00:00",
+                                                        "transcript":  "analysis/routing-all-transactions.json"
+                                                    }
+                                   }
+                   },
+                   {
+                       "page":  "ANALOGUE OUTPUTS",
+                       "row":  3,
+                       "ui_label":  "7 + 8",
+                       "wValue":  [
+                                      "0x0606",
+                                      "0x0607"
+                                  ],
+                       "sources":  {
+                                       "MAIN MIX":  {
+                                                        "payload_hex":  [
+                                                                            "3f",
+                                                                            "40"
+                                                                        ],
+                                                        "frames":  [
+                                                                       164876,
+                                                                       164878
+                                                                   ],
+                                                        "utc":  "2026-11-18T03:58:59.0218639+00:00",
+                                                        "transcript":  "analysis/routing-all-transactions.json"
+                                                    },
+                                       "ALT SPK":  {
+                                                       "payload_hex":  [
+                                                                           "41",
+                                                                           "42"
+                                                                       ],
+                                                       "frames":  [
+                                                                      168752,
+                                                                      168758
+                                                                  ],
+                                                       "utc":  "2026-11-18T03:58:59.9047361+00:00",
+                                                       "transcript":  "analysis/routing-all-transactions.json"
+                                                   },
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    172642,
+                                                                    172648
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:00.7861040+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE B":  {
+                                                     "payload_hex":  [
+                                                                         "34",
+                                                                         "35"
+                                                                     ],
+                                                     "frames":  [
+                                                                    180424,
+                                                                    180426
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:02.5520693+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE C":  {
+                                                     "payload_hex":  [
+                                                                         "36",
+                                                                         "37"
+                                                                     ],
+                                                     "frames":  [
+                                                                    188152,
+                                                                    188154
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:04.3020412+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE D":  {
+                                                     "payload_hex":  [
+                                                                         "38",
+                                                                         "39"
+                                                                     ],
+                                                     "frames":  [
+                                                                    195914,
+                                                                    195916
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:06.0637961+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "06",
+                                                                            "07"
+                                                                        ],
+                                                        "frames":  [
+                                                                       231904,
+                                                                       231910
+                                                                   ],
+                                                        "utc":  null,
+                                                        "transcript":  "analysis/routing-analog-late-transactions.json"
+                                                    }
+                                   }
+                   },
+                   {
+                       "page":  "ANALOGUE OUTPUTS",
+                       "row":  4,
+                       "ui_label":  "",
+                       "wValue":  [
+                                      "0x0608",
+                                      "0x0609"
+                                  ],
+                       "sources":  {
+                                       "MAIN MIX":  {
+                                                        "payload_hex":  [
+                                                                            "43",
+                                                                            "44"
+                                                                        ],
+                                                        "frames":  [
+                                                                       216884,
+                                                                       216886
+                                                                   ],
+                                                        "utc":  "2026-11-18T03:59:10.8195751+00:00",
+                                                        "transcript":  "analysis/routing-all-transactions.json"
+                                                    },
+                                       "ALT SPK":  {
+                                                       "payload_hex":  [
+                                                                           "41",
+                                                                           "42"
+                                                                       ],
+                                                       "frames":  [
+                                                                      221039,
+                                                                      221048
+                                                                  ],
+                                                       "utc":  "2026-11-18T03:59:11.7614894+00:00",
+                                                       "transcript":  "analysis/routing-all-transactions.json"
+                                                   },
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    225109,
+                                                                    225116
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:12.6765836+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE B":  {
+                                                     "payload_hex":  [
+                                                                         "34",
+                                                                         "35"
+                                                                     ],
+                                                     "frames":  [
+                                                                    232980,
+                                                                    232986
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:14.4909929+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE C":  {
+                                                     "payload_hex":  [
+                                                                         "36",
+                                                                         "37"
+                                                                     ],
+                                                     "frames":  [
+                                                                    240908,
+                                                                    240914
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:16.2859818+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE D":  {
+                                                     "payload_hex":  [
+                                                                         "38",
+                                                                         "39"
+                                                                     ],
+                                                     "frames":  [
+                                                                    248706,
+                                                                    248708
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:18.0639536+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 }
+                                   }
+                   },
+                   {
+                       "page":  "ANALOGUE OUTPUTS",
+                       "row":  5,
+                       "ui_label":  "",
+                       "wValue":  [
+                                      "0x060a",
+                                      "0x060b"
+                                  ],
+                       "sources":  {
+                                       "MAIN MIX":  {
+                                                        "payload_hex":  [
+                                                                            "43",
+                                                                            "44"
+                                                                        ],
+                                                        "frames":  [
+                                                                       256874,
+                                                                       256876
+                                                                   ],
+                                                        "utc":  "2026-11-18T03:59:19.9069238+00:00",
+                                                        "transcript":  "analysis/routing-all-transactions.json"
+                                                    },
+                                       "ALT SPK":  {
+                                                       "payload_hex":  [
+                                                                           "41",
+                                                                           "42"
+                                                                       ],
+                                                       "frames":  [
+                                                                      260708,
+                                                                      260714
+                                                                  ],
+                                                       "utc":  "2026-11-18T03:59:20.7865668+00:00",
+                                                       "transcript":  "analysis/routing-all-transactions.json"
+                                                   },
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    264576,
+                                                                    264582
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:21.6638924+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE B":  {
+                                                     "payload_hex":  [
+                                                                         "34",
+                                                                         "35"
+                                                                     ],
+                                                     "frames":  [
+                                                                    272452,
+                                                                    272454
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:23.4468817+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE C":  {
+                                                     "payload_hex":  [
+                                                                         "36",
+                                                                         "37"
+                                                                     ],
+                                                     "frames":  [
+                                                                    280484,
+                                                                    280490
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:25.2693045+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 },
+                                       "CUE D":  {
+                                                     "payload_hex":  [
+                                                                         "38",
+                                                                         "39"
+                                                                     ],
+                                                     "frames":  [
+                                                                    288210,
+                                                                    288216
+                                                                ],
+                                                     "utc":  "2026-11-18T03:59:27.0233513+00:00",
+                                                     "transcript":  "analysis/routing-all-transactions.json"
+                                                 }
+                                   }
+                   },
+                   {
+                       "page":  "DIGITAL OUTPUTS 1-8",
+                       "row":  0,
+                       "ui_label":  "9 + 10",
+                       "wValue":  [
+                                      "0x060c",
+                                      "0x060d"
+                                  ],
+                       "sources":  {
+                                       "MAIN MIX":  {
+                                                        "payload_hex":  [
+                                                                            "3f",
+                                                                            "40"
+                                                                        ],
+                                                        "frames":  [
+                                                                       298554,
+                                                                       298560
+                                                                   ],
+                                                        "utc":  "2026-11-18T03:59:29.3717584+00:00",
+                                                        "transcript":  "analysis/routing-all-transactions.json"
+                                                    },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "08",
+                                                                            "09"
+                                                                        ],
+                                                        "frames":  [
+                                                                       15387,
+                                                                       15397
+                                                                   ],
+                                                        "utc":  "2026-11-18T04:01:17.6658183+00:00",
+                                                        "transcript":  "analysis/routing-digital-transactions.json"
+                                                    },
+                                       "ALT SPK":  {
+                                                       "payload_hex":  [
+                                                                           "41",
+                                                                           "42"
+                                                                       ],
+                                                       "frames":  [
+                                                                      45309,
+                                                                      45317
+                                                                  ],
+                                                       "utc":  "2026-11-18T04:01:26.8760557+00:00",
+                                                       "transcript":  "analysis/routing-digital-transactions.json"
+                                                   },
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    83131,
+                                                                    83137
+                                                                ],
+                                                     "utc":  "2026-11-18T04:01:35.5527400+00:00",
+                                                     "transcript":  "analysis/routing-digital-transactions.json"
+                                                 },
+                                       "CUE B":  {
+                                                     "payload_hex":  [
+                                                                         "34",
+                                                                         "35"
+                                                                     ],
+                                                     "frames":  [
+                                                                    122223,
+                                                                    122229
+                                                                ],
+                                                     "utc":  "2026-11-18T04:01:44.4417034+00:00",
+                                                     "transcript":  "analysis/routing-digital-transactions.json"
+                                                 },
+                                       "CUE C":  {
+                                                     "payload_hex":  [
+                                                                         "36",
+                                                                         "37"
+                                                                     ],
+                                                     "frames":  [
+                                                                    171279,
+                                                                    171285
+                                                                ],
+                                                     "utc":  "2026-11-18T04:01:55.5936297+00:00",
+                                                     "transcript":  "analysis/routing-digital-transactions.json"
+                                                 },
+                                       "CUE D":  {
+                                                     "payload_hex":  [
+                                                                         "38",
+                                                                         "39"
+                                                                     ],
+                                                     "frames":  [
+                                                                    210177,
+                                                                    210183
+                                                                ],
+                                                     "utc":  "2026-11-18T04:02:04.4623398+00:00",
+                                                     "transcript":  "analysis/routing-digital-transactions.json"
+                                                 }
+                                   }
+                   },
+                   {
+                       "page":  "DIGITAL OUTPUTS 1-8",
+                       "row":  1,
+                       "ui_label":  "11 + 12",
+                       "wValue":  [
+                                      "0x060e",
+                                      "0x060f"
+                                  ],
+                       "sources":  {
+                                       "MAIN MIX":  {
+                                                        "payload_hex":  [
+                                                                            "3f",
+                                                                            "40"
+                                                                        ],
+                                                        "frames":  [
+                                                                       247887,
+                                                                       247893
+                                                                   ],
+                                                        "utc":  "2026-11-18T04:02:13.0345811+00:00",
+                                                        "transcript":  "analysis/routing-digital-transactions.json"
+                                                    },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "0a",
+                                                                            "0b"
+                                                                        ],
+                                                        "frames":  [
+                                                                       255311,
+                                                                       255317
+                                                                   ],
+                                                        "utc":  "2026-11-18T04:02:13.0595272+00:00",
+                                                        "transcript":  "analysis/routing-digital-transactions.json"
+                                                    },
+                                       "ALT SPK":  {
+                                                       "payload_hex":  [
+                                                                           "41",
+                                                                           "42"
+                                                                       ],
+                                                       "frames":  [
+                                                                      284841,
+                                                                      284843
+                                                                  ],
+                                                       "utc":  "2026-11-18T04:02:21.4235180+00:00",
+                                                       "transcript":  "analysis/routing-digital-transactions.json"
+                                                   },
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    4821,
+                                                                    4823
+                                                                ],
+                                                     "utc":  "2026-11-18T04:12:51.1420165+00:00",
+                                                     "transcript":  "analysis/routing-final-transactions.json"
+                                                 },
+                                       "CUE B":  null,
+                                       "CUE C":  null,
+                                       "CUE D":  null
+                                   }
+                   },
+                   {
+                       "page":  "DIGITAL OUTPUTS 1-8",
+                       "row":  2,
+                       "ui_label":  "13 + 14",
+                       "wValue":  [
+                                      "0x0610",
+                                      "0x0611"
+                                  ],
+                       "sources":  {
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    7507,
+                                                                    7509
+                                                                ],
+                                                     "utc":  "2026-11-18T04:08:22.0833363+00:00",
+                                                     "transcript":  "analysis/routing-addresses-transactions.json"
+                                                 },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "0c",
+                                                                            "0d"
+                                                                        ],
+                                                        "frames":  [
+                                                                       20141,
+                                                                       20147
+                                                                   ],
+                                                        "utc":  "2026-11-18T04:08:22.2205619+00:00",
+                                                        "transcript":  "analysis/routing-addresses-transactions.json"
+                                                    },
+                                       "MAIN MIX":  null,
+                                       "ALT SPK":  null,
+                                       "CUE B":  null,
+                                       "CUE C":  null,
+                                       "CUE D":  null
+                                   }
+                   },
+                   {
+                       "page":  "DIGITAL OUTPUTS 1-8",
+                       "row":  3,
+                       "ui_label":  "15 + 16",
+                       "wValue":  [
+                                      "0x0612",
+                                      "0x0613"
+                                  ],
+                       "sources":  {
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    311487,
+                                                                    311493
+                                                                ],
+                                                     "utc":  "2026-11-18T04:09:31.0926510+00:00",
+                                                     "transcript":  "analysis/routing-addresses-transactions.json"
+                                                 },
+                                       "DAW THRU":  null,
+                                       "MAIN MIX":  null,
+                                       "ALT SPK":  null,
+                                       "CUE B":  null,
+                                       "CUE C":  null,
+                                       "CUE D":  null
+                                   }
+                   },
+                   {
+                       "page":  "DIGITAL OUTPUTS 9-16",
+                       "row":  0,
+                       "ui_label":  "17 + 18",
+                       "wValue":  [
+                                      "0x0614",
+                                      "0x0615"
+                                  ],
+                       "sources":  {
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    7182,
+                                                                    7184
+                                                                ],
+                                                     "utc":  "2026-11-18T04:15:24.9638101+00:00",
+                                                     "transcript":  "analysis/routing-probe-transactions.json"
+                                                 },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "10",
+                                                                            "11"
+                                                                        ],
+                                                        "frames":  [
+                                                                       23162,
+                                                                       23172
+                                                                   ],
+                                                        "utc":  "2026-11-18T04:15:25.3057236+00:00",
+                                                        "transcript":  "analysis/routing-probe-transactions.json"
+                                                    },
+                                       "MAIN MIX":  null,
+                                       "ALT SPK":  null,
+                                       "CUE B":  null,
+                                       "CUE C":  null,
+                                       "CUE D":  null
+                                   }
+                   },
+                   {
+                       "page":  "DIGITAL OUTPUTS 9-16",
+                       "row":  1,
+                       "ui_label":  "19 + 20",
+                       "wValue":  [
+                                      "0x0616",
+                                      "0x0617"
+                                  ],
+                       "sources":  {
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    124590,
+                                                                    124594
+                                                                ],
+                                                     "utc":  "2026-11-18T04:15:51.6574183+00:00",
+                                                     "transcript":  "analysis/routing-probe-transactions.json"
+                                                 },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "12",
+                                                                            "13"
+                                                                        ],
+                                                        "frames":  [
+                                                                       139114,
+                                                                       139184
+                                                                   ],
+                                                        "utc":  "2026-11-18T04:15:52.0435749+00:00",
+                                                        "transcript":  "analysis/routing-probe-transactions.json"
+                                                    },
+                                       "MAIN MIX":  null,
+                                       "ALT SPK":  null,
+                                       "CUE B":  null,
+                                       "CUE C":  null,
+                                       "CUE D":  null
+                                   }
+                   },
+                   {
+                       "page":  "DIGITAL OUTPUTS 9-16",
+                       "row":  2,
+                       "ui_label":  "21 + 22",
+                       "wValue":  [
+                                      "0x0618",
+                                      "0x0619"
+                                  ],
+                       "sources":  {
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    239190,
+                                                                    239196
+                                                                ],
+                                                     "utc":  "2026-11-18T04:16:17.7513932+00:00",
+                                                     "transcript":  "analysis/routing-probe-transactions.json"
+                                                 },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "14",
+                                                                            "15"
+                                                                        ],
+                                                        "frames":  [
+                                                                       343480,
+                                                                       343488
+                                                                   ],
+                                                        "utc":  "2026-11-18T04:16:18.0559568+00:00",
+                                                        "transcript":  "analysis/routing-probe-transactions.json"
+                                                    },
+                                       "MAIN MIX":  null,
+                                       "ALT SPK":  null,
+                                       "CUE B":  null,
+                                       "CUE C":  null,
+                                       "CUE D":  null
+                                   }
+                   },
+                   {
+                       "page":  "DIGITAL OUTPUTS 9-16",
+                       "row":  3,
+                       "ui_label":  "23 + 24",
+                       "wValue":  [
+                                      "0x061a",
+                                      "0x061b"
+                                  ],
+                       "sources":  {
+                                       "CUE A":  {
+                                                     "payload_hex":  [
+                                                                         "32",
+                                                                         "33"
+                                                                     ],
+                                                     "frames":  [
+                                                                    443020,
+                                                                    443026
+                                                                ],
+                                                     "utc":  "2026-11-18T04:17:04.1603562+00:00",
+                                                     "transcript":  "analysis/routing-probe-transactions.json"
+                                                 },
+                                       "DAW THRU":  {
+                                                        "payload_hex":  [
+                                                                            "16",
+                                                                            "17"
+                                                                        ],
+                                                        "frames":  [
+                                                                       453822,
+                                                                       453828
+                                                                   ],
+                                                        "utc":  "2026-11-18T04:17:04.5255039+00:00",
+                                                        "transcript":  "analysis/routing-probe-transactions.json"
+                                                    },
+                                       "MAIN MIX":  null,
+                                       "ALT SPK":  null,
+                                       "CUE B":  null,
+                                       "CUE C":  null,
+                                       "CUE D":  null
+                                   }
+                   }
+               ],
+    "coverage":  {
+                     "destination_rows":  14,
+                     "individual_routes_observed":  62,
+                     "ui_combinations":  96,
+                     "null_source":  "USB payload not independently verified",
+                     "physical_signal_validation":  "not_performed"
+                 }
+}

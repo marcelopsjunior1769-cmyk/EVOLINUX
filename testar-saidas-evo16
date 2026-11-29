@@ -1,0 +1,77 @@
+#!/usr/bin/env bash
+set -eu
+
+repo=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+export PYTHONPATH="$repo/src"
+if [[ $# -eq 1 && ( $1 == --help || $1 == -h ) ]]; then
+    printf '%s\n' '  --simultaneo    ensaio Ardour/Soundcraft com ganho PipeWire' \
+        '  --soundcraft    modo Soundcraft — DAW THRU'
+    exec python3 -B -m evolinux.individual_output_test --help
+fi
+mode=test
+if [[ $# -eq 1 && $1 == --soundcraft ]]; then
+    mode=soundcraft
+    shift
+fi
+if [[ ${1-} == --simultaneo && $# -eq 1 ]]; then
+    mode=simultaneo
+    shift
+fi
+args=("$@")
+while (( $# )); do
+    if [[ $# -lt 2 || $1 != --saida || ${2-} != [1-8] ]]; then
+        printf '%s\n' "Uso: $0 [--saida N]... | --soundcraft | --simultaneo" >&2
+        exit 2
+    fi
+    shift 2
+done
+if [[ ! -t 0 || $EUID == 0 ]]; then
+    printf '%s\n' 'Execute como usuário normal no terminal da sessão gráfica.' >&2
+    exit 2
+fi
+for command in python3 pw-dump pw-cli pw-play sudo make flock; do
+    command -v "$command" >/dev/null
+done
+
+exec 9>"$HOME/.evo16-teste-saidas.lock"
+if ! flock -n 9; then
+    printf '%s\n' 'Já existe um teste interativo neste usuário.' >&2
+    exit 2
+fi
+if [[ -d /sys/module/evo16_route_test ]]; then
+    printf '%s\n' 'A bridge de teste já está carregada. Confira a sessão anterior e seu diário.' >&2
+    exit 2
+fi
+printf '%s' 'Digite CARREGAR para autorizar a bridge USB temporária: '
+if ! read -r answer || [[ $answer != CARREGAR ]]; then
+    exit 1
+fi
+
+build=$(mktemp -d)
+loaded=0
+cleanup() {
+    local status=$?
+    if (( loaded )); then
+        if ! sudo rmmod evo16_route_test; then
+            printf '%s\n' 'Bridge de teste ainda carregada.' >&2
+            status=2
+        fi
+    fi
+    rm -rf -- "$build"
+    exit "$status"
+}
+trap cleanup EXIT
+mkdir "$build/kernel" "$build/include"
+cp "$repo/include/evo16_bridge_uapi.h" "$build/include/"
+cp "$repo/kernel/evo16_readonly.c" "$build/kernel/evo16_route_test.c"
+sed 's/obj-m := evo16_readonly.o/obj-m := evo16_route_test.o/' "$repo/kernel/Makefile" > "$build/kernel/Makefile"
+make -C "$build/kernel" KCFLAGS=-DEVO16_ROUTE_TEST >&2
+sudo insmod "$build/kernel/evo16_route_test.ko"
+loaded=1
+if [[ $mode == soundcraft ]]; then
+    python3 -B -m evolinux --soundcraft
+elif [[ $mode == simultaneo ]]; then
+    python3 -B -m evolinux.simultaneous_output_test
+else
+    python3 -B -m evolinux.individual_output_test "${args[@]}"
+fi

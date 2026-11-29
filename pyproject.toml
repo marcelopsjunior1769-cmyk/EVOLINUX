@@ -1,32 +1,18 @@
 [build-system]
-requires = ["setuptools>=77"]
+requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "evolinux-evo16"
-version = "0.3.1"
-description = "Controlador nativo experimental Audient EVO 16 para ALSA no Linux"
-readme = "README.md"
+name = "evolinux"
+version = "0.5.1"
+description = "GUI Tkinter com simulação e diagnóstico ALSA/PipeWire somente de leitura da EVO 16"
 requires-python = ">=3.10"
-authors = [{name = "EVOLINUX contributors"}]
-license = "GPL-3.0-only"
-license-files = ["LICENSE", "LICENSES/*.txt", "third_party_licenses/*.txt"]
-keywords = ["audient", "evo16", "alsa", "pipewire", "linux"]
-classifiers = [
-  "Development Status :: 3 - Alpha",
-  "Operating System :: POSIX :: Linux",
-  "Programming Language :: Python :: 3",
-  "Topic :: Multimedia :: Sound/Audio",
-]
-
-[project.urls]
-Repository = "https://github.com/marcelopsjunior1769-cmyk/EVOLINUX"
 
 [project.scripts]
-evolinux = "evolinux.cli:main"
+evolinux = "evolinux.gui:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
-[tool.setuptools]
-include-package-data = false
+[tool.setuptools.package-data]
+evolinux = ["data/phase2/*.json"]

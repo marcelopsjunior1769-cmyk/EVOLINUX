@@ -29,3 +29,12 @@ htmlcov/
 /kernel/modules.order
 /kernel/.tmp_versions/
 /kernel/.*.d
+/checkpoints/
+/recovery/
+/kernel/build-*/
+/coleta-*.json
+/diagnostico-*.json
+/ensaio-*.jsonl
+/leitura-*.json
+/validacao-*.json
+/inventario-*.jsonl

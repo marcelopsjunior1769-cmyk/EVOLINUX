@@ -1,0 +1,5 @@
+sndfile: opened file "/fixture/aux0-candidato-m60.wav" format 00010003 channels:24 rate:48000
+connecting playback stream; target=alsa_output.usb-Audient_Audient_EVO16-00.pro-output-0
+stream state changed paused -> streaming
+stream node 209
+stream drained
